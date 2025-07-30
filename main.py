@@ -7,13 +7,13 @@ email: davidkrbusek@gmail.com
 
 import random
 
-print(f"Hi there, welcome to the game!")
-print("-" * 47)
-print(f"I've generated a random 4 digit number for you.\n"
-      f"Let's play a bulls and cows game.")
-print("-" * 47)
-print(f"Enter a number:")
-print("-" * 47)
+print(f"Hi there, welcome to the game! \n"
+      f" '-' * 47 \n"
+      f"I've generated a random 4 digit number for you.\n"
+      f"Let's play a bulls and cows game. \n"
+      f"'-' * 47 \n"
+      f"Enter a number: \n"
+      f"'-' * 47")
 
 # Function to generate a random 4-digit number with unique digits
 def generate_4_digit_number():
