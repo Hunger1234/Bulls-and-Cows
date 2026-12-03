@@ -1,10 +1,3 @@
-"""
-main.py: druhý projekt do Engeto Online Python Akademie
-
-author: David Krbušek
-email: davidkrbusek@gmail.com
-"""
-
 import random
 
 def main() -> None:
